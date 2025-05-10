@@ -79,3 +79,13 @@ These can be edited in:
 - /node_modules/@capacitor/android/capacitor/build.gradle
 - /android/capacitor-cordova-android-plugins/build.gradle
 - /android/capacitor-cordova-android-plugins/cordova.variables.gradle
+
+# Creating Icons in Android Studio
+1. Run `npx cap open android`
+2. Right-click on the "app" folder (in the Project explorer) > New > Image Asset
+3. In the Asset Studio window:
+   - Select "Launcher Icons (Adaptive and Legacy)" from Icon Type
+   - Click the Path button to select your image file
+   - Select "Background Layer" if you want to change the background color
+   - Click "Next" and then "Finish"
+4. Android Studio will automatically generate icons in all required sizes and replace the existing files
